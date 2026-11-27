@@ -1,0 +1,14 @@
+даташит_mitsumi-electronics-corp-m49sp-1_1797ed06d9
+
+!гестерезис_вихревыетоки_125
+
+!зависимость_проницаемости_от_частотыFrequency-Dependence_of_Relative_Permeability_in_S
+
+!ток_в_обмотке_Электротехника и электроника Часть1
+
+магн_прониц_от_частоты_21
+
+описание_динамики_и_установкиKenio-T_-Shagovye-dvigateli-i-ih-mikroprocessornye-sistemy-upravleniya-1987
+
+ток_в_обмотке_Stepping motors a guide to theory and practice_копия
+
